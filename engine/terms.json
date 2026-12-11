@@ -1,0 +1,641 @@
+{
+ "cats": [
+  {
+   "id": "visual",
+   "zh": "视觉风格",
+   "en": "Visual Styles"
+  },
+  {
+   "id": "light",
+   "zh": "光影与纹理",
+   "en": "Light & Texture"
+  },
+  {
+   "id": "motion",
+   "zh": "动画",
+   "en": "Animation"
+  },
+  {
+   "id": "mouse",
+   "zh": "鼠标交互",
+   "en": "Mouse Interaction"
+  },
+  {
+   "id": "scroll",
+   "zh": "滚动",
+   "en": "Scrolling"
+  },
+  {
+   "id": "type",
+   "zh": "字体排版",
+   "en": "Typography"
+  },
+  {
+   "id": "layout",
+   "zh": "布局",
+   "en": "Layout"
+  },
+  {
+   "id": "ux",
+   "zh": "UX 模式",
+   "en": "UX Patterns"
+  }
+ ],
+ "terms": [
+  {
+   "id": "bento",
+   "cat": "visual",
+   "zh": "便当网格",
+   "en": "Bento Grid",
+   "desc": "苹果风格卡片"
+  },
+  {
+   "id": "glass",
+   "cat": "visual",
+   "zh": "玻璃拟态",
+   "en": "Glassmorphism",
+   "desc": "磨砂玻璃"
+  },
+  {
+   "id": "neumorphism",
+   "cat": "visual",
+   "zh": "新拟物化",
+   "en": "Neumorphism",
+   "desc": "柔和的浮雕 UI"
+  },
+  {
+   "id": "claymorphism",
+   "cat": "visual",
+   "zh": "黏土拟态",
+   "en": "Claymorphism",
+   "desc": "黏土般的 3D 效果"
+  },
+  {
+   "id": "neobrutalism",
+   "cat": "visual",
+   "zh": "新粗野主义",
+   "en": "Neobrutalism",
+   "desc": "粗边框、硬阴影"
+  },
+  {
+   "id": "mesh-gradient",
+   "cat": "visual",
+   "zh": "网格渐变",
+   "en": "Mesh Gradient",
+   "desc": "混合色彩"
+  },
+  {
+   "id": "aurora",
+   "cat": "visual",
+   "zh": "极光渐变",
+   "en": "Aurora Gradient",
+   "desc": "北极光"
+  },
+  {
+   "id": "film-grain",
+   "cat": "visual",
+   "zh": "胶片颗粒",
+   "en": "Film Grain",
+   "desc": "电影质感"
+  },
+  {
+   "id": "halftone",
+   "cat": "visual",
+   "zh": "半调",
+   "en": "Halftone",
+   "desc": "复古圆点"
+  },
+  {
+   "id": "duotone",
+   "cat": "visual",
+   "zh": "双色调",
+   "en": "Duotone",
+   "desc": "双色图像"
+  },
+  {
+   "id": "glow",
+   "cat": "light",
+   "zh": "发光效果",
+   "en": "Glow",
+   "desc": "边缘发光"
+  },
+  {
+   "id": "inset-shadow",
+   "cat": "light",
+   "zh": "内阴影",
+   "en": "Inset Shadow",
+   "desc": "凹陷的纵深感"
+  },
+  {
+   "id": "layered-shadow",
+   "cat": "light",
+   "zh": "多层阴影",
+   "en": "Layered Shadows",
+   "desc": "叠加的阴影"
+  },
+  {
+   "id": "ambient-shadow",
+   "cat": "light",
+   "zh": "环境阴影",
+   "en": "Ambient Shadow",
+   "desc": "柔和阴影"
+  },
+  {
+   "id": "background-blur",
+   "cat": "light",
+   "zh": "背景模糊",
+   "en": "Background Blur",
+   "desc": "模糊的背景"
+  },
+  {
+   "id": "spotlight",
+   "cat": "light",
+   "zh": "聚光灯效果",
+   "en": "Spotlight",
+   "desc": "光柱照明"
+  },
+  {
+   "id": "gradient-border",
+   "cat": "light",
+   "zh": "渐变边框",
+   "en": "Gradient Border",
+   "desc": "渐变边缘"
+  },
+  {
+   "id": "highlight",
+   "cat": "light",
+   "zh": "高光",
+   "en": "Specular Highlight",
+   "desc": "表面反射"
+  },
+  {
+   "id": "chromatic-aberration",
+   "cat": "light",
+   "zh": "色差",
+   "en": "Chromatic Aberration",
+   "desc": "色彩分离"
+  },
+  {
+   "id": "liquid-glass",
+   "cat": "light",
+   "zh": "液态玻璃",
+   "en": "Liquid Glass",
+   "desc": "折射玻璃"
+  },
+  {
+   "id": "stagger",
+   "cat": "motion",
+   "zh": "交错动画",
+   "en": "Stagger Animation",
+   "desc": "依次运动"
+  },
+  {
+   "id": "spring",
+   "cat": "motion",
+   "zh": "弹簧动画",
+   "en": "Spring Animation",
+   "desc": "弹性运动"
+  },
+  {
+   "id": "easing",
+   "cat": "motion",
+   "zh": "缓动",
+   "en": "Easing",
+   "desc": "自然的加速与减速"
+  },
+  {
+   "id": "fade-in",
+   "cat": "motion",
+   "zh": "淡入",
+   "en": "Fade In",
+   "desc": "逐渐显现"
+  },
+  {
+   "id": "slide-in",
+   "cat": "motion",
+   "zh": "滑入",
+   "en": "Slide In",
+   "desc": "滑动进入"
+  },
+  {
+   "id": "scale",
+   "cat": "motion",
+   "zh": "缩放动画",
+   "en": "Scale Animation",
+   "desc": "大小变化"
+  },
+  {
+   "id": "morphing",
+   "cat": "motion",
+   "zh": "变形",
+   "en": "Morphing",
+   "desc": "形状转换"
+  },
+  {
+   "id": "shared-element",
+   "cat": "motion",
+   "zh": "共享元素转场",
+   "en": "Shared Element Transition",
+   "desc": "关联视图"
+  },
+  {
+   "id": "flip",
+   "cat": "motion",
+   "zh": "FLIP 动画",
+   "en": "FLIP Animation",
+   "desc": "平滑的布局变化"
+  },
+  {
+   "id": "overshoot",
+   "cat": "motion",
+   "zh": "过冲",
+   "en": "Overshoot",
+   "desc": "运动超出目标位置"
+  },
+  {
+   "id": "smear-frame",
+   "cat": "motion",
+   "zh": "顿帧",
+   "en": "Smear Frame",
+   "desc": "撞击时的停顿"
+  },
+  {
+   "id": "impact-frame",
+   "cat": "motion",
+   "zh": "冲击帧",
+   "en": "Impact Frame",
+   "desc": "视觉冲击"
+  },
+  {
+   "id": "magnetic",
+   "cat": "mouse",
+   "zh": "磁性按钮",
+   "en": "Magnetic Button",
+   "desc": "光标吸引"
+  },
+  {
+   "id": "tilt",
+   "cat": "mouse",
+   "zh": "3D 倾斜",
+   "en": "3D Tilt",
+   "desc": "交互式透视"
+  },
+  {
+   "id": "hover-reveal",
+   "cat": "mouse",
+   "zh": "悬停显现",
+   "en": "Hover Reveal",
+   "desc": "隐藏内容"
+  },
+  {
+   "id": "hover-lift",
+   "cat": "mouse",
+   "zh": "悬停浮起",
+   "en": "Hover Lift",
+   "desc": "元素上浮"
+  },
+  {
+   "id": "cursor-trail",
+   "cat": "mouse",
+   "zh": "光标轨迹",
+   "en": "Cursor Trail",
+   "desc": "指针拖尾"
+  },
+  {
+   "id": "custom-cursor",
+   "cat": "mouse",
+   "zh": "自定义光标",
+   "en": "Custom Cursor",
+   "desc": "独特指针"
+  },
+  {
+   "id": "magnifier",
+   "cat": "mouse",
+   "zh": "图像放大镜",
+   "en": "Image Magnifier",
+   "desc": "局部放大"
+  },
+  {
+   "id": "ripple",
+   "cat": "mouse",
+   "zh": "涟漪效果",
+   "en": "Ripple Effect",
+   "desc": "点击涟漪"
+  },
+  {
+   "id": "particle-trail",
+   "cat": "mouse",
+   "zh": "粒子拖尾",
+   "en": "Particle Trail",
+   "desc": "移动的粒子"
+  },
+  {
+   "id": "cursor-gradient",
+   "cat": "mouse",
+   "zh": "跟随光标的渐变",
+   "en": "Cursor-following Gradient",
+   "desc": "动态光影"
+  },
+  {
+   "id": "parallax",
+   "cat": "scroll",
+   "zh": "视差滚动",
+   "en": "Parallax Scrolling",
+   "desc": "分层运动"
+  },
+  {
+   "id": "scroll-reveal",
+   "cat": "scroll",
+   "zh": "滚动显现",
+   "en": "Scroll Reveal",
+   "desc": "滚动触发的入场效果"
+  },
+  {
+   "id": "scroll-snap",
+   "cat": "scroll",
+   "zh": "滚动吸附",
+   "en": "Scroll Snap",
+   "desc": "自动对齐"
+  },
+  {
+   "id": "scroll-driven",
+   "cat": "scroll",
+   "zh": "滚动驱动动画",
+   "en": "Scroll-driven Animation",
+   "desc": "与滚动联动的运动"
+  },
+  {
+   "id": "sticky-scroll",
+   "cat": "scroll",
+   "zh": "粘性滚动",
+   "en": "Sticky Scroll",
+   "desc": "固定元素"
+  },
+  {
+   "id": "horizontal-scroll",
+   "cat": "scroll",
+   "zh": "横向滚动",
+   "en": "Horizontal Scroll",
+   "desc": "横向滑动"
+  },
+  {
+   "id": "scroll-progress",
+   "cat": "scroll",
+   "zh": "滚动进度",
+   "en": "Scroll Progress",
+   "desc": "进度指示器"
+  },
+  {
+   "id": "scroll-scrub",
+   "cat": "scroll",
+   "zh": "滚动逐帧控制",
+   "en": "Scroll Scrubbing",
+   "desc": "通过滚动控制播放"
+  },
+  {
+   "id": "scrollytelling",
+   "cat": "scroll",
+   "zh": "滚动叙事",
+   "en": "Scrollytelling",
+   "desc": "交互式叙事"
+  },
+  {
+   "id": "infinite-scroll",
+   "cat": "scroll",
+   "zh": "无限滚动",
+   "en": "Infinite Scroll",
+   "desc": "持续加载"
+  },
+  {
+   "id": "kinetic-type",
+   "cat": "type",
+   "zh": "动态字体",
+   "en": "Kinetic Typography",
+   "desc": "运动的文字"
+  },
+  {
+   "id": "typewriter",
+   "cat": "type",
+   "zh": "打字机效果",
+   "en": "Typewriter Effect",
+   "desc": "逐字显示文字"
+  },
+  {
+   "id": "scramble",
+   "cat": "type",
+   "zh": "文字乱码",
+   "en": "Text Scramble",
+   "desc": "随机字母"
+  },
+  {
+   "id": "gradient-text",
+   "cat": "type",
+   "zh": "渐变文字",
+   "en": "Gradient Text",
+   "desc": "彩色渐变"
+  },
+  {
+   "id": "text-reveal",
+   "cat": "type",
+   "zh": "文字显现",
+   "en": "Text Reveal",
+   "desc": "遮罩显现"
+  },
+  {
+   "id": "marquee",
+   "cat": "type",
+   "zh": "文字跑马灯",
+   "en": "Marquee",
+   "desc": "循环滚动的文字"
+  },
+  {
+   "id": "count-up",
+   "cat": "type",
+   "zh": "数字递增动画",
+   "en": "Count-up",
+   "desc": "动画数字"
+  },
+  {
+   "id": "variable-font",
+   "cat": "type",
+   "zh": "可变字体动画",
+   "en": "Variable Font Animation",
+   "desc": "变化的字体属性"
+  },
+  {
+   "id": "text-stroke",
+   "cat": "type",
+   "zh": "文字描边",
+   "en": "Text Stroke",
+   "desc": "描边文字"
+  },
+  {
+   "id": "glitch",
+   "cat": "type",
+   "zh": "故障效果",
+   "en": "Glitch Effect",
+   "desc": "数字失真"
+  },
+  {
+   "id": "masonry",
+   "zh": "瀑布流布局",
+   "en": "Masonry Layout",
+   "desc": "Pinterest 风格网格",
+   "cat": "layout"
+  },
+  {
+   "id": "split-screen",
+   "zh": "分屏",
+   "en": "Split Screen",
+   "desc": "分割视图",
+   "cat": "layout"
+  },
+  {
+   "id": "asymmetric",
+   "zh": "非对称布局",
+   "en": "Asymmetric Layout",
+   "desc": "刻意的不对称",
+   "cat": "layout"
+  },
+  {
+   "id": "hero",
+   "zh": "首屏区域",
+   "en": "Hero Section",
+   "desc": "主视觉",
+   "cat": "layout"
+  },
+  {
+   "id": "sticky-nav",
+   "zh": "粘性导航",
+   "en": "Sticky Navigation",
+   "desc": "固定导航",
+   "cat": "layout"
+  },
+  {
+   "id": "responsive-grid",
+   "zh": "响应式网格",
+   "en": "Responsive Grid",
+   "desc": "自适应列数",
+   "cat": "layout"
+  },
+  {
+   "id": "fab",
+   "zh": "悬浮操作按钮",
+   "en": "Floating Action Button",
+   "desc": "悬浮的主要操作按钮",
+   "cat": "layout"
+  },
+  {
+   "id": "bottom-sheet",
+   "zh": "底部面板",
+   "en": "Bottom Sheet",
+   "desc": "底部弹出面板",
+   "cat": "layout"
+  },
+  {
+   "id": "drawer",
+   "zh": "抽屉",
+   "en": "Drawer",
+   "desc": "侧边面板",
+   "cat": "layout"
+  },
+  {
+   "id": "lightbox",
+   "zh": "灯箱",
+   "en": "Lightbox",
+   "desc": "放大的媒体内容",
+   "cat": "layout"
+  },
+  {
+   "id": "command-palette",
+   "zh": "命令面板",
+   "en": "Command Palette",
+   "desc": "全局命令",
+   "cat": "ux"
+  },
+  {
+   "id": "drag-drop",
+   "zh": "拖放",
+   "en": "Drag and Drop",
+   "desc": "直接操作",
+   "cat": "ux"
+  },
+  {
+   "id": "autocomplete",
+   "zh": "自动补全",
+   "en": "Autocomplete",
+   "desc": "输入建议",
+   "cat": "ux"
+  },
+  {
+   "id": "debounce",
+   "zh": "防抖",
+   "en": "Debounce",
+   "desc": "延迟执行",
+   "cat": "ux"
+  },
+  {
+   "id": "inline-edit",
+   "zh": "内联编辑",
+   "en": "Inline Editing",
+   "desc": "就地编辑",
+   "cat": "ux"
+  },
+  {
+   "id": "progressive-disclosure",
+   "zh": "渐进式披露",
+   "en": "Progressive Disclosure",
+   "desc": "逐步增加复杂度",
+   "cat": "ux"
+  },
+  {
+   "id": "undo",
+   "zh": "撤销模式",
+   "en": "Undo Pattern",
+   "desc": "撤销操作",
+   "cat": "ux"
+  },
+  {
+   "id": "long-press",
+   "zh": "长按",
+   "en": "Long Press",
+   "desc": "按住交互",
+   "cat": "ux"
+  },
+  {
+   "id": "swipe-actions",
+   "zh": "滑动操作",
+   "en": "Swipe Actions",
+   "desc": "手势快捷操作",
+   "cat": "ux"
+  },
+  {
+   "id": "rubber-band",
+   "zh": "橡皮筋效果",
+   "en": "Rubber Band",
+   "desc": "弹性滚动",
+   "cat": "ux"
+  },
+  {
+   "id": "coyote-time",
+   "zh": "土狼时间",
+   "en": "Coyote Time",
+   "desc": "容错的跳跃时机",
+   "cat": "ux"
+  },
+  {
+   "id": "optimistic-ui",
+   "zh": "乐观 UI",
+   "en": "Optimistic UI",
+   "desc": "即时更新 UI",
+   "cat": "ux"
+  },
+  {
+   "id": "perceived-speed",
+   "zh": "感知延迟",
+   "en": "Perceived Latency",
+   "desc": "让体验感觉更快",
+   "cat": "ux"
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+  "parallax": {
+    "uses": [
+      "品牌官网首屏背景",
+      "游戏与电影宣传页",
+      "产品页滚动的分区过渡"
+    ],
+    "cases": [
+      {
+        "name": "Apple AirPods Pro 产品页",
+        "what": "用 parallax-image 图层让前后景随滚动以不同速度位移",
+        "url": "https://www.apple.com/airpods-pro/"
+      },
+      {
+        "name": "Firewatch 官网",
+        "what": "Campo Santo 的游戏官网，森林插画分多层做视差位移",
+        "url": "https://www.firewatchgame.com/"
+      }
+    ]
+  },
+  "scroll-reveal": {
+    "uses": [
+      "落地页的内容分区入场",
+      "博客文章标题出现",
+      "数据看板的卡片入场"
+    ],
+    "cases": [
+      {
+        "name": "Microsoft Surface 首页",
+        "what": "标题用 data-inview-anim 在滚入视口时逐词上浮",
+        "url": "https://www.microsoft.com/en-us/surface"
+      },
+      {
+        "name": "AOS (Animate On Scroll)",
+        "what": "开源库给元素加 data-aos，进入视口时播放预设动画",
+        "url": "https://michalsnik.github.io/aos/"
+      },
+      {
+        "name": "MDN Intersection Observer API",
+        "what": "IntersectionObserver API 用可见性变化触发入场逻辑",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API"
+      }
+    ]
+  },
+  "scroll-snap": {
+    "uses": [
+      "移动端的图片轮播",
+      "商品卡片横向列表",
+      "全屏整页的分段浏览"
+    ],
+    "cases": [
+      {
+        "name": "Airbnb 首页",
+        "what": "卡片列表设 scroll-snap-type: x mandatory，松手对齐整张卡片",
+        "url": "https://www.airbnb.com/"
+      },
+      {
+        "name": "MDN CSS Scroll Snap",
+        "what": "CSS Scroll Snap 模块文档，给出 scroll-snap-type 与 align 的具体用法",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap"
+      }
+    ]
+  },
+  "scroll-driven": {
+    "uses": [
+      "产品页滚动演示动画",
+      "数据故事的分步图表",
+      "教程里的滚动步骤"
+    ],
+    "cases": [
+      {
+        "name": "Apple AirPods Pro 产品页",
+        "what": "scroll-group 与 animation 让内容随滚动位置驱动动画",
+        "url": "https://www.apple.com/airpods-pro/"
+      },
+      {
+        "name": "Chrome for Developers",
+        "what": "Chrome 团队的滚动驱动动画指南，用 animation-timeline 绑定时间线",
+        "url": "https://developer.chrome.com/docs/css-ui/scroll-driven-animations"
+      },
+      {
+        "name": "MDN 滚动驱动动画指南",
+        "what": "CSS 滚动驱动动画模块，说明 scroll() 与 view() 两种时间线",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations"
+      }
+    ]
+  },
+  "sticky-scroll": {
+    "uses": [
+      "产品功能分步讲解",
+      "长文图表与文字并排",
+      "目录固定在页面侧边"
+    ],
+    "cases": [
+      {
+        "name": "Apple AirPods Pro 产品页",
+        "what": "sticky-container 固定图像，滚动时文字与动画继续推进",
+        "url": "https://www.apple.com/airpods-pro/"
+      },
+      {
+        "name": "NYT Snow Fall",
+        "what": "2012 年雪崩报道，图表与视频在文字滚动时停在视口",
+        "url": "https://www.nytimes.com/projects/2012/snow-fall/index.html"
+      },
+      {
+        "name": "MDN position",
+        "what": "position: sticky 的官方说明，元素到阈值后固定在滚动容器",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+      }
+    ]
+  },
+  "horizontal-scroll": {
+    "uses": [
+      "产品图集横向浏览",
+      "品牌时间线水平推进",
+      "设计作品集横向翻页"
+    ],
+    "cases": [
+      {
+        "name": "Apple AirPods Pro 产品页",
+        "what": "scroll-gallery 横向排列功能卡片，滚动时整组横向移动",
+        "url": "https://www.apple.com/airpods-pro/"
+      },
+      {
+        "name": "Airbnb 首页",
+        "what": "首页横向卡片列表溢出时 overflow-x 滚动，配合 snap 对齐",
+        "url": "https://www.airbnb.com/"
+      },
+      {
+        "name": "MDN overflow-x",
+        "what": "overflow-x 属性文档，控制块级容器的横向溢出与滚动",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-x"
+      }
+    ]
+  },
+  "scroll-progress": {
+    "uses": [
+      "长文章的阅读进度条",
+      "分步导览的位置提示",
+      "图集横向位置指示"
+    ],
+    "cases": [
+      {
+        "name": "Microsoft Surface 首页",
+        "what": "Surface 首页按 data-scroll-progress 的 0 与 0.5 节点切换文案与画面",
+        "url": "https://www.microsoft.com/en-us/surface"
+      },
+      {
+        "name": "MDN 滚动驱动动画指南",
+        "what": "滚动驱动动画指南，用进度时间线把滚动位置映射为 0–1",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations"
+      }
+    ]
+  },
+  "scroll-scrub": {
+    "uses": [
+      "产品页的拆解动画",
+      "视频随滚动逐帧播放",
+      "交互教程的步骤演示"
+    ],
+    "cases": [
+      {
+        "name": "Apple AirPods Pro 产品页",
+        "what": "VideoScrub 组件把滚动位置映射为视频进度，逐帧播放",
+        "url": "https://www.apple.com/airpods-pro/"
+      },
+      {
+        "name": "GSAP ScrollTrigger",
+        "what": "ScrollTrigger 的 scrub 选项把动画进度绑定到滚动位置",
+        "url": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/"
+      }
+    ]
+  },
+  "scrollytelling": {
+    "uses": [
+      "数据新闻的长篇专题",
+      "调查报道的可视化",
+      "品牌年度回顾页面"
+    ],
+    "cases": [
+      {
+        "name": "NYT Snow Fall",
+        "what": "2012 年雪崩事故报道，滚动推进文字、视频与地形图",
+        "url": "https://www.nytimes.com/projects/2012/snow-fall/index.html"
+      },
+      {
+        "name": "The Pudding 官方教程",
+        "what": "官方教程对比六种 scrollytelling 库的滚动叙事实现",
+        "url": "https://pudding.cool/process/how-to-implement-scrollytelling"
+      },
+      {
+        "name": "Scrollama",
+        "what": "开源库用 step 元素与视口交叉触发叙事步骤",
+        "url": "https://github.com/russellsamora/scrollama"
+      }
+    ]
+  },
+  "infinite-scroll": {
+    "uses": [
+      "社交产品的信息流",
+      "图片站的瀑布流列表",
+      "搜索结果的连续列表"
+    ],
+    "cases": [
+      {
+        "name": "Pinterest 首页",
+        "what": "首页图钉流下滑到底自动加载下一批，不出现页码",
+        "url": "https://www.pinterest.com/"
+      },
+      {
+        "name": "MDN Intersection Observer API",
+        "what": "用 IntersectionObserver 监听列表底部哨兵元素触发加载",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API"
+      }
+    ]
+  }
+}

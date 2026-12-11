@@ -1,0 +1,202 @@
+{
+  "bento": {
+    "uses": [
+      "产品官网的功能总览",
+      "SaaS 仪表盘的首页概览",
+      "个人主页与作品集"
+    ],
+    "cases": [
+      {
+        "name": "Apple 官网 iPhone 页面",
+        "what": "用大小不一的圆角卡片并列展示机型、影像与芯片",
+        "url": "https://www.apple.com/iphone/"
+      },
+      {
+        "name": "Apple Human Interface Guidelines — Widgets",
+        "what": "小组件分小、中、大和超大尺寸，对应多尺寸卡片布局",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/widgets"
+      }
+    ]
+  },
+  "glass": {
+    "uses": [
+      "悬浮在内容上的工具栏",
+      "侧栏、弹窗与通知中心",
+      "控制中心与导航栏"
+    ],
+    "cases": [
+      {
+        "name": "Apple Human Interface Guidelines — Materials",
+        "what": "Liquid Glass 与标准材质让背景色彩透过前景，建立层级",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/materials"
+      },
+      {
+        "name": "Microsoft Windows 11 — Acrylic 材质",
+        "what": "Acrylic 笔刷生成半透明纹理，用于窗口和浮层背景",
+        "url": "https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic"
+      }
+    ]
+  },
+  "neumorphism": {
+    "uses": [
+      "智能家居的控制面板",
+      "音乐播放器的旋钮与按钮",
+      "单色的控制仪表盘"
+    ],
+    "cases": [
+      {
+        "name": "Neumorphism.io",
+        "what": "生成 Soft UI 正负双向阴影 CSS，页面本身是灰底凸起控件",
+        "url": "https://neumorphism.io/"
+      },
+      {
+        "name": "Themesberg — Neumorphism UI",
+        "what": "基于 Bootstrap 的组件库，按原版 neumorphism 规范做阴影与配色",
+        "url": "https://themesberg.com/product/ui-kits/neumorphism-ui"
+      },
+      {
+        "name": "Hype4 Academy — Neumorphism in user interfaces",
+        "what": "Michał Malewicz 解释同色背景配双侧阴影的 Soft UI 做法",
+        "url": "https://hype4.academy/articles/design/neumorphism-in-user-interfaces"
+      }
+    ]
+  },
+  "claymorphism": {
+    "uses": [
+      "儿童教育与健康类 App",
+      "品牌吉祥物与 3D 插画",
+      "消费级产品落地页"
+    ],
+    "cases": [
+      {
+        "name": "Hype4 Academy — Claymorphism in User Interfaces",
+        "what": "Michał Malewicz 定义黏土风：厚圆角、内外阴影、软 3D 质感",
+        "url": "https://hype4.academy/articles/design/claymorphism-in-user-interfaces"
+      },
+      {
+        "name": "clay.css（codeAdrian）",
+        "what": "CSS 微类库，给元素加黏土风的内外阴影与圆润造型",
+        "url": "https://github.com/codeAdrian/clay.css"
+      }
+    ]
+  },
+  "neobrutalism": {
+    "uses": [
+      "独立产品与创作者平台",
+      "活动页与设计作品集",
+      "SaaS 产品的营销落地页"
+    ],
+    "cases": [
+      {
+        "name": "Gumroad 官网",
+        "what": "高饱和粉色、黑描边和硬边卡片，弱化渐变与投影",
+        "url": "https://gumroad.com/"
+      },
+      {
+        "name": "Neobrutalism.dev",
+        "what": "基于 shadcn/ui 的组件库，提供粗描边、硬阴影和亮色块",
+        "url": "https://neobrutalism.dev/"
+      }
+    ]
+  },
+  "mesh-gradient": {
+    "uses": [
+      "产品发布页的主视觉",
+      "品牌落地页的背景图",
+      "演示文稿与海报封面"
+    ],
+    "cases": [
+      {
+        "name": "Meshy — Mesh Gradient Generator",
+        "what": "用四色调色板生成多色网格渐变并导出 PNG",
+        "url": "https://meshgradient.in/"
+      },
+      {
+        "name": "MDN — radial-gradient()",
+        "what": "多个径向渐变叠加可手写多色网格渐变背景",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/radial-gradient"
+      },
+      {
+        "name": "Aceternity UI — Background Gradient",
+        "what": "提供 React 背景渐变组件，用于首屏整块铺底",
+        "url": "https://ui.aceternity.com/components/background-gradient"
+      }
+    ]
+  },
+  "aurora": {
+    "uses": [
+      "SaaS 产品首页首屏背景",
+      "深色主题的产品发布页",
+      "登录页与空状态插画"
+    ],
+    "cases": [
+      {
+        "name": "Aceternity UI — Aurora Background",
+        "what": "用多层模糊渐变做缓慢流动的极光背景组件",
+        "url": "https://ui.aceternity.com/components/aurora-background"
+      },
+      {
+        "name": "Hype4 Academy — Aurora UI",
+        "what": "Michał Malewicz 把模糊有机渐变列为 2021 年的视觉趋势",
+        "url": "https://hype4.academy/articles/design/aurora-ui-new-visual-trend-for-2021"
+      }
+    ]
+  },
+  "film-grain": {
+    "uses": [
+      "摄影与设计作品集网站",
+      "复古品牌的视觉纹理",
+      "视频与动效叠加层"
+    ],
+    "cases": [
+      {
+        "name": "Adobe Photoshop — Add grain texture",
+        "what": "Grain 调整给图像叠加颗粒纹理，可调数量和大小",
+        "url": "https://helpx.adobe.com/photoshop/desktop/create-manage-layers/color-adjustment-fill-layers/enhance-texture-with-grain.html"
+      },
+      {
+        "name": "CSS-Tricks — Grainy Gradients",
+        "what": "在渐变上叠加噪点，给平滑色块加胶片颗粒感",
+        "url": "https://css-tricks.com/grainy-gradients/"
+      }
+    ]
+  },
+  "halftone": {
+    "uses": [
+      "印刷风海报与封面",
+      "品牌插画与包装纹理",
+      "复古专题页与背景"
+    ],
+    "cases": [
+      {
+        "name": "GIMP — Newsprint 滤镜",
+        "what": "用网点疏密模拟连续调，可调周期、角度和图案",
+        "url": "https://docs.gimp.org/2.10/en/gimp-filter-newsprint.html"
+      },
+      {
+        "name": "维基百科 — Halftone",
+        "what": "用大小或间距变化的网点模拟连续调图像",
+        "url": "https://en.wikipedia.org/wiki/Halftone"
+      }
+    ]
+  },
+  "duotone": {
+    "uses": [
+      "音乐与流媒体品牌视觉",
+      "杂志内页的专题摄影",
+      "活动海报与专辑封面"
+    ],
+    "cases": [
+      {
+        "name": "Adobe Photoshop — Duotones",
+        "what": "用两种油墨映射灰度图像，扩大印刷的色调范围",
+        "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-effects-techniques/duotones-in-photoshop.html"
+      },
+      {
+        "name": "Spotify × COLLINS 品牌重塑",
+        "what": "把歌手照片处理成高对比双色调，统一品牌配色",
+        "url": "https://www.wearecollins.com/work/spotify/"
+      }
+    ]
+  }
+}

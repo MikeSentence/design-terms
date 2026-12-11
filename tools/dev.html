@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VC 示例开发页</title>
+<link rel="stylesheet" href="../engine/engine.css">
+<style>
+  /* 开发页的中性外壳:只是为了看清示例,不是设计稿 */
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; transition: background-color .4s ease; }
+  .dev-bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 10px 16px; font-size: 14px; background: color-mix(in srgb, var(--paper) 88%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .dev-bar b { font-weight: 800; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 16px; }
+</style>
+</head>
+<body>
+<div class="dev-bar"><b>VC 示例开发页</b><span id="info"></span></div>
+<div class="wrap"><div id="grid"></div></div>
+
+<script src="../engine/palettes.js"></script>
+<script src="../engine/assets.js"></script>
+<script src="../engine/fonts.js"></script>
+<script src="../engine/engine.js"></script>
+<script src="../engine/term-list.js"></script>
+<script src="../demos/_reference.js"></script>
+<script src="../demos/visual.js"></script>
+<script src="../demos/light.js"></script>
+<script src="../demos/motion.js"></script>
+<script src="../demos/mouse.js"></script>
+<script src="../demos/scroll.js"></script>
+<script src="../demos/type.js"></script>
+<script src="../demos/layout.js"></script>
+<script src="../demos/ux.js"></script>
+<script src="../demos/ux2.js"></script>
+<script src="../demos/_stub.js"></script>
+<script>
+  /* 地址栏参数:cat 分类 / only 只要哪几个术语 / set 配色组 wall|paper|dark / pal 配色 id / col 卡片宽 / cols 列数 / u 行高 / gap 瓦片间距 / rad 圆角 */
+  (function () {
+    const q = new URLSearchParams(location.search);
+    const set = q.get('set') || 'wall';
+    const palettes = VC.palettes[set] || VC.palettes.wall;
+    if (q.get('u')) document.documentElement.style.setProperty('--vc-u', q.get('u') + 'px');
+    if (q.get('gap')) document.documentElement.style.setProperty('--vc-gap', q.get('gap') + 'px');
+    if (q.get('rad')) document.documentElement.style.setProperty('--vc-rad', q.get('rad') + 'px');
+    VC.init({ root: document.getElementById('grid'), palettes, palette: q.get('pal') || palettes[0].id, colWidth: Number(q.get('col') || 330), maxCols: Number(q.get('cols') || 3) });
+    VC.go({ cat: q.get('cat') || 'visual', q: q.get('q') || '' });
+    const only = (q.get('only') || '').split(',').filter(Boolean);
+    if (only.length) VC.render(VC.state.terms.filter((t) => only.includes(t.id)));
+    const errs = VC.validate();
+    document.getElementById('info').textContent = errs.length ? errs.length + ' 个结构问题(见控制台)' : document.querySelectorAll('.vc-card').length + ' 个术语 / ' + document.querySelectorAll('.vc-demo').length + ' 个示例';
+    window.VC_DEV = { errors: errs, set, validate: VC.validate };
+    if (errs.length) console.warn('[VC] 结构问题:\n' + errs.join('\n'));
+  })();
+</script>
+</body>
+</html>

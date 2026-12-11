@@ -1,0 +1,202 @@
+{
+ "glow": {
+  "uses": [
+   "深色首屏的主视觉光效",
+   "按钮悬停的外发光",
+   "选中卡片的边缘光"
+  ],
+  "cases": [
+   {
+    "name": "Vercel 官网",
+    "what": "首页背景资源以 glow 命名,用暖色光晕衬托深色主视觉",
+    "url": "https://vercel.com/"
+   },
+   {
+    "name": "Raycast 官网",
+    "what": "窗口样式用 0 0 20px 的彩色外阴影形成发光边缘",
+    "url": "https://www.raycast.com/"
+   }
+  ]
+ },
+ "inset-shadow": {
+  "uses": [
+   "搜索框与输入框的凹陷感",
+   "滑道与进度槽的底面",
+   "按钮按下时的内陷态"
+  ],
+  "cases": [
+   {
+    "name": "Raycast 官网",
+    "what": "窗口与顶栏用 inset 高光阴影压出玻璃边缘厚度",
+    "url": "https://www.raycast.com/"
+   },
+   {
+    "name": "MDN box-shadow",
+    "what": "文档说明 inset 关键字把外阴影改为内阴影",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow"
+   }
+  ]
+ },
+ "layered-shadow": {
+  "uses": [
+   "弹出菜单与下拉面板",
+   "模态对话框的浮层",
+   "卡片堆叠的层级关系"
+  ],
+  "cases": [
+   {
+    "name": "Microsoft Fluent 2",
+    "what": "规范把阴影拆成锐利 key 与柔和 ambient 多层叠加",
+    "url": "https://fluent2.microsoft.design/elevation"
+   },
+   {
+    "name": "Tailwind CSS",
+    "what": "shadow-md 等默认值由两层模糊半径不同的 box-shadow 组成",
+    "url": "https://tailwindcss.com/docs/box-shadow"
+   },
+   {
+    "name": "Apple macOS",
+    "what": "窗口与菜单用多层阴影与桌面背景拉开距离",
+    "url": "https://www.apple.com/macos/"
+   }
+  ]
+ },
+ "ambient-shadow": {
+  "uses": [
+   "浅色界面的悬浮卡片",
+   "系统通知与浮出层",
+   "大面积留白的弹窗"
+  ],
+  "cases": [
+   {
+    "name": "Microsoft Fluent 2",
+    "what": "规范区分锐利 key 阴影与柔和 ambient 阴影,后者表达距离",
+    "url": "https://fluent2.microsoft.design/elevation"
+   },
+   {
+    "name": "Notion",
+    "what": "弹出菜单与浮层用大范围低对比阴影浮在正文上方",
+    "url": "https://www.notion.com/"
+   }
+  ]
+ },
+ "background-blur": {
+  "uses": [
+   "毛玻璃导航栏与工具栏",
+   "弹窗背后的模糊遮罩",
+   "侧栏与通知面板区域"
+  ],
+  "cases": [
+   {
+    "name": "Windows 11 Acrylic",
+    "what": "Acrylic 材质由背景模糊、色调叠加与噪点层组成",
+    "url": "https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic"
+   },
+   {
+    "name": "MDN backdrop-filter",
+    "what": "该属性对元素背后内容做 blur 等图形处理",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"
+   }
+  ]
+ },
+ "spotlight": {
+  "uses": [
+   "首屏主标题的聚光提亮",
+   "卡片上跟随光斑的焦点",
+   "黑暗场景中的局部照明"
+  ],
+  "cases": [
+   {
+    "name": "TypeHero 官网",
+    "what": "首页用 animate-beam 光束把视线引向主标题区域",
+    "url": "https://typehero.dev/"
+   },
+   {
+    "name": "Aceternity UI Spotlight",
+    "what": "组件渲染一束静态聚光灯,文档注明灵感来自 TypeHero 首页",
+    "url": "https://ui.aceternity.com/components/spotlight"
+   }
+  ]
+ },
+ "gradient-border": {
+  "uses": [
+   "定价卡片的渐变描边",
+   "主按钮的彩色边框",
+   "头像外的渐变圆环"
+  ],
+  "cases": [
+   {
+    "name": "Apple Intelligence",
+    "what": "Siri 激活时用环绕屏幕边缘的彩色发光边框提示状态",
+    "url": "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/"
+   },
+   {
+    "name": "MDN border-image",
+    "what": "border-image 接受渐变图源来绘制边框线",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-image"
+   },
+   {
+    "name": "Magic UI Border Beam",
+    "what": "渐变光束沿容器边框移动,颜色由 colorFrom 与 colorTo 定义",
+    "url": "https://magicui.design/docs/components/border-beam"
+   }
+  ]
+ },
+ "highlight": {
+  "uses": [
+   "玻璃与塑料表面的反光点",
+   "按钮和卡片边缘的内侧高光",
+   "产品渲染里的材质反光"
+  ],
+  "cases": [
+   {
+    "name": "Apple Liquid Glass",
+    "what": "控件边缘带高光与阴影,并随背后的内容折射变化",
+    "url": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/"
+   },
+   {
+    "name": "MDN box-shadow",
+    "what": "inset 关键字把阴影画在边框内侧,常用来做内侧高光",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow"
+   }
+  ]
+ },
+ "chromatic-aberration": {
+  "uses": [
+   "故障风格的标题与 Logo",
+   "科技产品预告片主视觉",
+   "音乐与游戏宣传图"
+  ],
+  "cases": [
+   {
+    "name": "Unity URP 后处理",
+    "what": "Chromatic Aberration 效果在明暗交界处生成彩色边缘,模拟镜头色散",
+    "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/post-processing-chromatic-aberration.html"
+   },
+   {
+    "name": "ReactBits Glitch Text",
+    "what": "组件用 RGB 通道分离与抖动做文字色差效果",
+    "url": "https://reactbits.dev/text-animations/glitch-text"
+   }
+  ]
+ },
+ "liquid-glass": {
+  "uses": [
+   "iOS 26 的按钮与切换控件",
+   "悬浮工具栏与标签栏",
+   "锁屏与主屏幕图标"
+  ],
+  "cases": [
+   {
+    "name": "Apple Newsroom",
+    "what": "iOS 26 等系统引入半透明、会实时响应运动的 Liquid Glass 材质",
+    "url": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/"
+   },
+   {
+    "name": "Apple Developer Liquid Glass",
+    "what": "官方文档说明 Liquid Glass 的材质特性与实现方式",
+    "url": "https://developer.apple.com/documentation/technologyoverviews/liquid-glass"
+   }
+  ]
+ }
+}

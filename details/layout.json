@@ -1,0 +1,197 @@
+{
+  "masonry": {
+    "uses": [
+      "图片社交平台的信息流",
+      "设计作品集的瀑布流展示",
+      "电商商品列表的错落排布"
+    ],
+    "cases": [
+      {
+        "name": "Pinterest",
+        "what": "信息流按图片高度纵向排布，列宽固定、行高不定",
+        "url": "https://www.pinterest.com/"
+      },
+      {
+        "name": "CSS Grid Layout Level 3（CSSWG）",
+        "what": "规范把 masonry 定义为网格按行或列自动填充的布局",
+        "url": "https://drafts.csswg.org/css-grid-3/"
+      }
+    ]
+  },
+  "split-screen": {
+    "uses": [
+      "平板上的双应用并排",
+      "登录页左表单右插画",
+      "邮件列表与详情双栏"
+    ],
+    "cases": [
+      {
+        "name": "Apple iPadOS Split View",
+        "what": "两个 App 各占屏幕一侧并排运行，中间可拖动分隔条",
+        "url": "https://www.apple.com/ipad/"
+      },
+      {
+        "name": "Material Design 3 Canonical layouts",
+        "what": "list-detail 与 supporting pane 规定宽屏双栏、窄屏单栏",
+        "url": "https://m3.material.io/foundations/layout/canonical-layouts"
+      }
+    ]
+  },
+  "asymmetric": {
+    "uses": [
+      "作品集首屏的错位图文",
+      "新闻首页的头条与侧栏",
+      "房源照片的左大右小拼贴"
+    ],
+    "cases": [
+      {
+        "name": "Airbnb 房源详情页",
+        "what": "左侧一张大图、右侧四张小图拼成不等宽图墙",
+        "url": "https://www.airbnb.com/"
+      },
+      {
+        "name": "Bootstrap 栅格系统",
+        "what": "12 列栅格用 col-4 与 col-8 组合出不等宽两栏",
+        "url": "https://getbootstrap.com/docs/5.3/layout/grid/"
+      }
+    ]
+  },
+  "hero": {
+    "uses": [
+      "产品官网首页首屏",
+      "SaaS 落地页的报名区",
+      "新品发布的单屏主视觉"
+    ],
+    "cases": [
+      {
+        "name": "Apple iPhone 官网",
+        "what": "首屏用整幅产品图配一句标语和购买入口",
+        "url": "https://www.apple.com/iphone/"
+      },
+      {
+        "name": "Stripe 官网",
+        "what": "顶部主标题、行动按钮与产品界面截图同屏",
+        "url": "https://stripe.com/"
+      }
+    ]
+  },
+  "sticky-nav": {
+    "uses": [
+      "长页面的顶部主导航",
+      "文档站的侧边目录",
+      "电商详情页的购买栏"
+    ],
+    "cases": [
+      {
+        "name": "Apple iPhone 官网",
+        "what": "滚过首屏后顶部导航收缩并固定在窗口顶端",
+        "url": "https://www.apple.com/iphone/"
+      },
+      {
+        "name": "MDN position 属性文档",
+        "what": "position: sticky 让元素滚动到阈值后吸附在容器边缘",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+      }
+    ]
+  },
+  "responsive-grid": {
+    "uses": [
+      "视频平台的首页卡片墙",
+      "电商商品列表",
+      "仪表盘的数据卡片"
+    ],
+    "cases": [
+      {
+        "name": "YouTube 首页",
+        "what": "视频卡片网格随窗口宽度增减列数",
+        "url": "https://www.youtube.com/"
+      },
+      {
+        "name": "Bootstrap 栅格系统",
+        "what": "用断点类控制列数与换行，适配手机到桌面",
+        "url": "https://getbootstrap.com/docs/5.3/layout/grid/"
+      }
+    ]
+  },
+  "fab": {
+    "uses": [
+      "移动端发帖与新建议入口",
+      "邮箱的撰写按钮",
+      "地图的定位与图层开关"
+    ],
+    "cases": [
+      {
+        "name": "Material Design 3 FAB",
+        "what": "悬浮在主内容之上、承载页面首要动作的圆形按钮",
+        "url": "https://m3.material.io/components/floating-action-button/overview"
+      },
+      {
+        "name": "Gmail",
+        "what": "桌面版右下角固定一个圆形撰写按钮",
+        "url": "https://mail.google.com/"
+      }
+    ]
+  },
+  "bottom-sheet": {
+    "uses": [
+      "地图地点详情面板",
+      "移动端分享与筛选菜单",
+      "播放器的更多操作面板"
+    ],
+    "cases": [
+      {
+        "name": "Material Design 3 Bottom sheets",
+        "what": "从屏幕底部滑出、可拖拽展开的面板规范",
+        "url": "https://m3.material.io/components/bottom-sheets/overview"
+      },
+      {
+        "name": "Google 地图",
+        "what": "点击地点后详情从底部弹出，可上拖铺满屏幕",
+        "url": "https://www.google.com/maps"
+      },
+      {
+        "name": "Apple HIG Sheets",
+        "what": "表单与操作列表以卡片形式从屏幕底部升起",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/sheets"
+      }
+    ]
+  },
+  "drawer": {
+    "uses": [
+      "移动端主导航菜单",
+      "后台系统的侧边功能区",
+      "邮件应用的文件夹切换"
+    ],
+    "cases": [
+      {
+        "name": "Material Design 3 Navigation drawer",
+        "what": "从左侧滑出的常驻或临时导航面板规范",
+        "url": "https://m3.material.io/components/navigation-drawer/overview"
+      },
+      {
+        "name": "Notion",
+        "what": "移动端点侧栏图标滑出页面树，选中后收起",
+        "url": "https://www.notion.com/"
+      }
+    ]
+  },
+  "lightbox": {
+    "uses": [
+      "图片站的点击放大查看",
+      "电商商品图的多图切换",
+      "作品集的单图沉浸浏览"
+    ],
+    "cases": [
+      {
+        "name": "Instagram 网页版",
+        "what": "点击帖子后图片在暗色遮罩上以浮层打开",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "name": "PhotoSwipe",
+        "what": "开源灯箱库，支持双指缩放与左右滑动切图",
+        "url": "https://photoswipe.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "magnetic": {
+    "uses": [
+      "营销落地页的主行动按钮",
+      "作品集首页的导航链接",
+      "产品页的圆形浮动按钮"
+    ],
+    "cases": [
+      {
+        "name": "Cuberto 官网",
+        "what": "按钮在指针靠近时被吸引偏移，Codrops 复刻项目称灵感来自这里",
+        "url": "https://cuberto.com/"
+      },
+      {
+        "name": "Codrops MagneticButtons",
+        "what": "开源复刻 Cuberto 磁性按钮，按指针相对位置位移，移出后回弹",
+        "url": "https://github.com/codrops/MagneticButtons"
+      }
+    ]
+  },
+  "tilt": {
+    "uses": [
+      "作品集的项目封面卡片",
+      "电商商品图的立体预览",
+      "影视或游戏卡片展示"
+    ],
+    "cases": [
+      {
+        "name": "Apple tvOS 主屏幕",
+        "what": "图标由 2–5 层图像组成，焦点移动时随遥控方向轻摆产生视差",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/app-icons"
+      },
+      {
+        "name": "VanillaTilt 官方演示",
+        "what": "按鼠标坐标计算 rotateX/rotateY，默认最大倾斜 35 度，可选 glare",
+        "url": "https://micku7zu.github.io/vanilla-tilt.js/"
+      },
+      {
+        "name": "Atropos 官方演示",
+        "what": "指针事件驱动的 3D 视差悬停，鼠标和触摸屏共用同一套交互",
+        "url": "https://atroposjs.com/"
+      }
+    ]
+  },
+  "hover-reveal": {
+    "uses": [
+      "商品图悬停显示操作按钮",
+      "视频卡片悬停显示简介",
+      "列表行悬停显示行内操作"
+    ],
+    "cases": [
+      {
+        "name": "Pinterest 的 Pin 卡片",
+        "what": "桌面端悬停 Pin 时浮现保存按钮，平时隐藏以保持图片干净",
+        "url": "https://www.pinterest.com/"
+      },
+      {
+        "name": "Spotify Web Player",
+        "what": "专辑封面悬停时浮现绿色播放按钮，指针移开即隐藏",
+        "url": "https://open.spotify.com/"
+      },
+      {
+        "name": "MDN :hover 伪类",
+        "what": "文档示例用 :hover 在指针移入时改变样式或显示子元素",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover"
+      }
+    ]
+  },
+  "hover-lift": {
+    "uses": [
+      "功能卡片悬停抬升",
+      "商品卡片悬停浮起",
+      "数据面板悬停强调"
+    ],
+    "cases": [
+      {
+        "name": "Material Design 3 Elevation",
+        "what": "用阴影层级表达表面高度，卡片可在悬停时提升层级",
+        "url": "https://m3.material.io/styles/elevation/overview"
+      },
+      {
+        "name": "Vuetify v-hover",
+        "what": "组件库用 hover 状态驱动 elevation 变化，演示卡片浮起效果",
+        "url": "https://vuetifyjs.com/en/components/hover/"
+      }
+    ]
+  },
+  "cursor-trail": {
+    "uses": [
+      "创意作品集的指针拖尾",
+      "节日活动的鼠标特效",
+      "游戏官网的氛围装饰"
+    ],
+    "cases": [
+      {
+        "name": "Microsoft Windows 指针轨迹",
+        "what": "在鼠标设置里勾选显示指针轨迹，可调轨迹长度，快速移动时更易看见",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings"
+      },
+      {
+        "name": "tholman/cursor-effects",
+        "what": "开源库提供 Rainbow、Ghost、Trailing Cursor 等多种拖尾效果",
+        "url": "https://github.com/tholman/cursor-effects"
+      }
+    ]
+  },
+  "custom-cursor": {
+    "uses": [
+      "作品集站的自绘指针",
+      "多人协作的彩色光标",
+      "创意工具的功能光标"
+    ],
+    "cases": [
+      {
+        "name": "Figma 多人光标",
+        "what": "协作文件里显示每位成员的实时光标，可跟着对方视角查看画布",
+        "url": "https://help.figma.com/hc/en-us/articles/360040322673-Use-cursors-in-multiplayer"
+      },
+      {
+        "name": "Cuberto 官网",
+        "what": "用 .mf-cursor 自绘光标，带隐藏、文字、图标、媒体和激活状态",
+        "url": "https://cuberto.com/"
+      },
+      {
+        "name": "MDN cursor",
+        "what": "CSS cursor 属性内置 zoom-in、grab、none 等值，用于替换系统指针",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/cursor"
+      }
+    ]
+  },
+  "magnifier": {
+    "uses": [
+      "电商商品图查看纹理",
+      "地图或设计稿局部查看",
+      "文档与票据细节放大"
+    ],
+    "cases": [
+      {
+        "name": "Apple 放大器",
+        "what": "iPhone 和 iPad 用摄像头当数码放大镜，可冻结画面并套用颜色滤镜",
+        "url": "https://www.apple.com/accessibility/vision/"
+      },
+      {
+        "name": "Drift 图片缩放库",
+        "what": "鼠标移入图片时弹出跟随指针的 ZoomPane，默认放大 3 倍",
+        "url": "https://github.com/imgix/drift"
+      }
+    ]
+  },
+  "ripple": {
+    "uses": [
+      "移动端按钮的点击反馈",
+      "列表项的点按高亮",
+      "卡片与图标的触摸响应"
+    ],
+    "cases": [
+      {
+        "name": "Material Design Ripples",
+        "what": "点击时从触点向外扩散涟漪，提示操作已被系统接收",
+        "url": "https://m2.material.io/develop/web/components/ripples"
+      },
+      {
+        "name": "Android RippleDrawable",
+        "what": "Android 官方 Drawable，按热点位置绘制随状态变化的涟漪",
+        "url": "https://developer.android.com/reference/android/graphics/drawable/RippleDrawable"
+      }
+    ]
+  },
+  "particle-trail": {
+    "uses": [
+      "创意作品集的粒子拖尾",
+      "节日页面的星尘效果",
+      "音乐或游戏官网氛围"
+    ],
+    "cases": [
+      {
+        "name": "tsParticles Firefly 预设",
+        "what": "官方 README 称该预设加载小粒子渐隐的鼠标拖尾，效果像萤火虫",
+        "url": "https://github.com/tsparticles/tsparticles"
+      },
+      {
+        "name": "tholman/cursor-effects",
+        "what": "开源库含 Bubbles、Snowflake、Fairy Dust 等跟随指针的粒子效果",
+        "url": "https://github.com/tholman/cursor-effects"
+      }
+    ]
+  },
+  "cursor-gradient": {
+    "uses": [
+      "产品官网的首屏光晕",
+      "功能卡片的边框高光",
+      "仪表盘的指针聚光"
+    ],
+    "cases": [
+      {
+        "name": "Linear 官网",
+        "what": "窗口卡片边框用 --edge-highlight-x/y 变量，让径向渐变跟随指针移动",
+        "url": "https://linear.app/"
+      },
+      {
+        "name": "Aceternity UI Card Spotlight",
+        "what": "卡片内用径向渐变做聚光，并按指针位置更新光源中心",
+        "url": "https://ui.aceternity.com/components/card-spotlight"
+      }
+    ]
+  }
+}

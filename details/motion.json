@@ -1,0 +1,270 @@
+{
+  "stagger": {
+    "uses": [
+      "列表与网格的逐项入场",
+      "导航菜单顺序展开",
+      "图表数据依次出现"
+    ],
+    "cases": [
+      {
+        "name": "Microsoft Fluent 2",
+        "what": "Motion 指南用 Staggering 说明错开各段动画的起始时间",
+        "url": "https://fluent2.microsoft.design/motion"
+      },
+      {
+        "name": "Framer Motion 文档",
+        "what": "stagger() 为多个子动画设置依次递增的起始延迟",
+        "url": "https://motion.dev/docs/react-animation"
+      }
+    ]
+  },
+  "spring": {
+    "uses": [
+      "可拖拽面板松手回弹",
+      "开关与滑块的弹性过渡",
+      "底部弹层的跟手动画"
+    ],
+    "cases": [
+      {
+        "name": "Apple WWDC 2018 设计流体界面",
+        "what": "用阻尼比和频率描述弹簧，并演示音乐 App 的滑动关闭",
+        "url": "https://developer.apple.com/videos/play/wwdc2018/803/"
+      },
+      {
+        "name": "Framer Motion spring",
+        "what": "用 bounce、stiffness 与 damping 三个参数控制弹簧动画",
+        "url": "https://motion.dev/docs/spring"
+      }
+    ]
+  },
+  "easing": {
+    "uses": [
+      "页面与路由切换过渡",
+      "按钮悬停与按下反馈",
+      "模态框进出场动画"
+    ],
+    "cases": [
+      {
+        "name": "MDN CSS easing-function",
+        "what": "列出 ease、ease-in 等关键字，并说明 cubic-bezier 自定义曲线",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function"
+      },
+      {
+        "name": "Android TimeInterpolator",
+        "what": "TimeInterpolator 定义动画速度曲线，控制加速与减速",
+        "url": "https://developer.android.com/reference/android/animation/TimeInterpolator"
+      },
+      {
+        "name": "Google Material Design 3",
+        "what": "列出 emphasized 与 standard 等缓动曲线以及时长 token",
+        "url": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs"
+      }
+    ]
+  },
+  "fade-in": {
+    "uses": [
+      "首屏内容加载出现",
+      "图片懒加载后显示",
+      "通知提示的淡入浮现"
+    ],
+    "cases": [
+      {
+        "name": "Google Material Design 3",
+        "what": "Fade through 模式让旧内容淡出、新内容淡入",
+        "url": "https://m3.material.io/styles/motion/transitions/transition-patterns"
+      },
+      {
+        "name": "MDN CSS opacity",
+        "what": "opacity 由 0 过渡到 1，配合 transition 完成淡入效果",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/opacity"
+      },
+      {
+        "name": "Android Crossfade 文档",
+        "what": "Crossfade 让新视图淡入的同时旧视图淡出",
+        "url": "https://developer.android.com/training/animation/crossfade"
+      }
+    ]
+  },
+  "slide-in": {
+    "uses": [
+      "移动端侧边抽屉面板",
+      "底部弹出的动作面板",
+      "页面之间的水平转场"
+    ],
+    "cases": [
+      {
+        "name": "watchOS Sheet（Apple HIG）",
+        "what": "watchOS 的 sheet 从当前内容上方滑入并覆盖",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/sheets"
+      },
+      {
+        "name": "MDN CSS translate",
+        "what": "用 translateX 或 translateY 位移并配合 transition 完成滑入动画",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate"
+      },
+      {
+        "name": "Google Material Design 3",
+        "what": "Shared axis 模式沿 X 轴滑动切换相关页面",
+        "url": "https://m3.material.io/styles/motion/transitions/transition-patterns"
+      }
+    ]
+  },
+  "scale": {
+    "uses": [
+      "卡片悬停轻微放大",
+      "按钮按下的缩放反馈",
+      "图片预览的放大展开"
+    ],
+    "cases": [
+      {
+        "name": "macOS Dock",
+        "what": "鼠标掠过图标时放大，移开后恢复原尺寸",
+        "url": "https://en.wikipedia.org/wiki/Dock_(macOS)"
+      },
+      {
+        "name": "Apple Human Interface Guidelines",
+        "what": "visionOS 照片中的全景图快速展开铺满空间",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/motion"
+      },
+      {
+        "name": "MDN CSS scale",
+        "what": "scale() 改变元素尺寸并可配合 transition 过渡",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale"
+      }
+    ]
+  },
+  "morphing": {
+    "uses": [
+      "播放与暂停图标切换",
+      "按钮变为加载指示器",
+      "汉堡菜单变成关闭图标"
+    ],
+    "cases": [
+      {
+        "name": "Figma Smart Animate",
+        "what": "匹配图层后自动补间位置、尺寸与旋转",
+        "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+      },
+      {
+        "name": "Google Material Design 3",
+        "what": "Container transform 把一个容器变成另一个界面",
+        "url": "https://m3.material.io/styles/motion/transitions/transition-patterns"
+      },
+      {
+        "name": "GSAP MorphSVGPlugin",
+        "what": "在不同 SVG 路径之间插值生成变形动画",
+        "url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin/"
+      }
+    ]
+  },
+  "shared-element": {
+    "uses": [
+      "列表卡片展开到详情页",
+      "缩略图放大为全屏图片",
+      "头像进入个人主页"
+    ],
+    "cases": [
+      {
+        "name": "Android Shared Element Transition",
+        "what": "用 transitionName 把 Activity 中的视图延续到下一屏",
+        "url": "https://developer.android.com/training/transitions/start-activity"
+      },
+      {
+        "name": "Figma Smart Animate",
+        "what": "名称和层级匹配的图层跨画板连续移动",
+        "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+      },
+      {
+        "name": "Framer Motion 文档",
+        "what": "layoutId 让不同组件中的元素共享同一动画身份",
+        "url": "https://motion.dev/docs/react-layout-animations"
+      }
+    ]
+  },
+  "flip": {
+    "uses": [
+      "列表排序后的平滑重排",
+      "网格与列表布局切换",
+      "删除条目后的补位动画"
+    ],
+    "cases": [
+      {
+        "name": "CSS-Tricks",
+        "what": "用 First、Last、Invert、Play 四个步骤解释布局动画原理",
+        "url": "https://css-tricks.com/animating-layouts-with-the-flip-technique/"
+      },
+      {
+        "name": "Chrome Dev Summit 网站",
+        "what": "Paul Lewis 在官网用 FLIP 实现点击卡片展开",
+        "url": "https://aerotwist.com/blog/flip-your-animations/"
+      },
+      {
+        "name": "Framer Motion 文档",
+        "what": "布局动画用 transform 补间位置与尺寸变化",
+        "url": "https://motion.dev/docs/react-layout-animations"
+      }
+    ]
+  },
+  "overshoot": {
+    "uses": [
+      "通知与提示的弹出",
+      "开关拨动后的回弹",
+      "拖拽松手后的越界回弹"
+    ],
+    "cases": [
+      {
+        "name": "Apple WWDC 2018 设计流体界面",
+        "what": "音乐 App 滑动关闭用 80% 阻尼产生少量过冲",
+        "url": "https://developer.apple.com/videos/play/wwdc2018/803/"
+      },
+      {
+        "name": "Framer Motion spring",
+        "what": "bounce 参数让弹簧越过目标位置后再回弹",
+        "url": "https://motion.dev/docs/spring"
+      }
+    ]
+  },
+  "smear-frame": {
+    "uses": [
+      "高速挥拳与奔跑的中间帧",
+      "逐帧动画的快速动作",
+      "游戏角色的高速移动"
+    ],
+    "cases": [
+      {
+        "name": "Wikipedia: Smear frame",
+        "what": "定义涂抹帧为模拟运动模糊的拉伸画面",
+        "url": "https://en.wikipedia.org/wiki/Smear_frame"
+      },
+      {
+        "name": "Cartoon Brew",
+        "what": "回顾动画涂抹的用法并以《德芙男孩》为例",
+        "url": "https://www.cartoonbrew.com/ideas-commentary/whats-that-crazy-drawing-or-how-i-came-to-know-and-love-animation-smears-78893.html"
+      },
+      {
+        "name": "Sony Pictures《蜘蛛侠：平行宇宙》",
+        "what": "放弃运动模糊，用 2D 涂抹表现高速摆动",
+        "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+      }
+    ]
+  },
+  "impact-frame": {
+    "uses": [
+      "格斗与动作场面的命中瞬间",
+      "动画角色的重击停顿",
+      "游戏打击感的强化"
+    ],
+    "cases": [
+      {
+        "name": "Yutaka Nakamura（中村丰）",
+        "what": "作画以大量冲击帧强化动作场面著称",
+        "url": "https://en.wikipedia.org/wiki/Yutaka_Nakamura"
+      },
+      {
+        "name": "Sony Pictures Imageworks《GOAT》",
+        "what": "团队用体育卡牌图形设计影片的冲击帧",
+        "url": "https://en.wikipedia.org/wiki/Goat_(2026_film)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+ "visual": [
+  "bento",
+  "glass",
+  "neumorphism",
+  "claymorphism",
+  "neobrutalism",
+  "mesh-gradient",
+  "aurora",
+  "film-grain",
+  "halftone",
+  "duotone"
+ ],
+ "light": [
+  "glow",
+  "inset-shadow",
+  "layered-shadow",
+  "ambient-shadow",
+  "background-blur",
+  "spotlight",
+  "gradient-border",
+  "highlight",
+  "chromatic-aberration",
+  "liquid-glass"
+ ],
+ "motion": [
+  "stagger",
+  "spring",
+  "easing",
+  "fade-in",
+  "slide-in",
+  "scale",
+  "morphing",
+  "shared-element",
+  "flip",
+  "overshoot",
+  "smear-frame",
+  "impact-frame"
+ ],
+ "mouse": [
+  "magnetic",
+  "tilt",
+  "hover-reveal",
+  "hover-lift",
+  "cursor-trail",
+  "custom-cursor",
+  "magnifier",
+  "ripple",
+  "particle-trail",
+  "cursor-gradient"
+ ],
+ "scroll": [
+  "parallax",
+  "scroll-reveal",
+  "scroll-snap",
+  "scroll-driven",
+  "sticky-scroll",
+  "horizontal-scroll",
+  "scroll-progress",
+  "scroll-scrub",
+  "scrollytelling",
+  "infinite-scroll"
+ ],
+ "type": [
+  "kinetic-type",
+  "typewriter",
+  "scramble",
+  "gradient-text",
+  "text-reveal",
+  "marquee",
+  "count-up",
+  "variable-font",
+  "text-stroke",
+  "glitch"
+ ],
+ "layout": [
+  "masonry",
+  "split-screen",
+  "asymmetric",
+  "hero",
+  "sticky-nav",
+  "responsive-grid",
+  "fab",
+  "bottom-sheet",
+  "drawer",
+  "lightbox"
+ ],
+ "ux": [
+  "command-palette",
+  "drag-drop",
+  "autocomplete",
+  "debounce",
+  "inline-edit",
+  "progressive-disclosure",
+  "undo",
+  "long-press",
+  "swipe-actions",
+  "rubber-band",
+  "coyote-time",
+  "optimistic-ui",
+  "perceived-speed"
+ ]
+}

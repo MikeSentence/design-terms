@@ -1,0 +1,192 @@
+{
+ "kinetic-type": {
+  "uses": [
+   "品牌发布会开场标题",
+   "音乐节海报的主标题",
+   "产品页首屏的大字"
+  ],
+  "cases": [
+   {
+    "name": "Google Fonts Knowledge — Kinetic typography",
+    "what": "词条解释用文字的运动、缩放与排列变化表达语气",
+    "url": "https://fonts.google.com/knowledge/glossary/kinetic_typography"
+   },
+   {
+    "name": "Motion (Framer Motion) 文档",
+    "what": "示例用 animate 让文字逐项位移与淡入,串成运动标题",
+    "url": "https://motion.dev/docs/react-animation"
+   }
+  ]
+ },
+ "typewriter": {
+  "uses": [
+   "终端演示与命令回放",
+   "聊天机器人的逐字回复",
+   "品牌故事的逐句叙述"
+  ],
+  "cases": [
+   {
+    "name": "CSS-Tricks — Typewriter Effect",
+    "what": "用 steps() 与宽度动画让一行文字逐字显示",
+    "url": "https://css-tricks.com/snippets/css/typewriter-effect/"
+   },
+   {
+    "name": "TypeIt",
+    "what": "轻量库支持逐字输入、删除与多段循环",
+    "url": "https://www.typeitjs.com/"
+   }
+  ]
+ },
+ "scramble": {
+  "uses": [
+   "科技产品预告标题",
+   "解密与黑客主题界面",
+   "加载中的随机字符"
+  ],
+  "cases": [
+   {
+    "name": "GSAP ScrambleTextPlugin",
+    "what": "把文字在随机字符与目标文本之间逐字替换",
+    "url": "https://gsap.com/docs/v3/Plugins/ScrambleTextPlugin/"
+   },
+   {
+    "name": "MDN Math.random",
+    "what": "生成随机字符,是乱码解码效果的常见实现方式",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random"
+   }
+  ]
+ },
+ "gradient-text": {
+  "uses": [
+   "品牌主标题",
+   "定价页的强调数字",
+   "深色首屏的大字"
+  ],
+  "cases": [
+   {
+    "name": "Spotify Wrapped",
+    "what": "年度回顾用彩色渐变填充大号标题与数字",
+    "url": "https://www.spotify.com/wrapped/"
+   },
+   {
+    "name": "MDN background-clip",
+    "what": "background-clip:text 让背景渐变只显示在文字形状里",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip"
+   }
+  ]
+ },
+ "text-reveal": {
+  "uses": [
+   "长文标题的逐行揭开",
+   "作品集的图片说明",
+   "滚动叙事的章节标题"
+  ],
+  "cases": [
+   {
+    "name": "GSAP SplitText",
+    "what": "把文本拆成行与词,配合遮罩逐段显现",
+    "url": "https://gsap.com/docs/v3/Plugins/SplitText/"
+   },
+   {
+    "name": "MDN clip-path",
+    "what": "clip-path 控制元素的可见区域,用来做遮罩揭开",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path"
+   }
+  ]
+ },
+ "marquee": {
+  "uses": [
+   "活动页顶部的滚动公告",
+   "潮流品牌的标语带",
+   "展览页的循环字幕"
+  ],
+  "cases": [
+   {
+    "name": "Wikipedia — Marquee element",
+    "what": "HTML 的 marquee 标签让文字在容器里循环滚动",
+    "url": "https://en.wikipedia.org/wiki/Marquee_element"
+   },
+   {
+    "name": "MDN CSS animations",
+    "what": "用 translate 与 infinite 动画可以重做无缝跑马灯",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation"
+   }
+  ]
+ },
+ "count-up": {
+  "uses": [
+   "年度报告的关键数字",
+   "销售页的成果数据",
+   "加载完成后的统计卡"
+  ],
+  "cases": [
+   {
+    "name": "CountUp.js",
+    "what": "轻量库把数字从起点滚动到目标值",
+    "url": "https://inorganik.github.io/countUp.js/"
+   },
+   {
+    "name": "MDN requestAnimationFrame",
+    "what": "逐帧更新数值,实现平滑的数字递增",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame"
+   }
+  ]
+ },
+ "variable-font": {
+  "uses": [
+   "交互式标题的字重变化",
+   "响应式排版的字宽调整",
+   "品牌字体的动态展示"
+  ],
+  "cases": [
+   {
+    "name": "Google Fonts Knowledge — Variable fonts",
+    "what": "一个字体文件提供字重、字宽等连续可调轴",
+    "url": "https://fonts.google.com/knowledge/using_type/using_variable_fonts"
+   },
+   {
+    "name": "MDN font-variation-settings",
+    "what": "通过字体轴名与数值直接控制可变字体",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-variation-settings"
+   }
+  ]
+ },
+ "text-stroke": {
+  "uses": [
+   "海报式空心大字",
+   "叠加描边的标题",
+   "游戏与潮牌的视觉字"
+  ],
+  "cases": [
+   {
+    "name": "MDN -webkit-text-stroke",
+    "what": "给文字加描边,并分别设置宽度与颜色",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-text-stroke"
+   },
+   {
+    "name": "CSS-Tricks — Adding Stroke to Web Text",
+    "what": "对比 text-shadow 与 text-stroke 两种描边做法",
+    "url": "https://css-tricks.com/adding-stroke-to-web-text/"
+   }
+  ]
+ },
+ "glitch": {
+  "uses": [
+   "科技与赛博主题标题",
+   "游戏发布页主视觉",
+   "错误页与加载状态"
+  ],
+  "cases": [
+   {
+    "name": "CSS-Tricks — Glitch Effect",
+    "what": "用伪元素与 clip 动画做出错位抖动",
+    "url": "https://css-tricks.com/glitch-effect/"
+   },
+   {
+    "name": "Cyberpunk 2077 官网",
+    "what": "页面标题与界面用故障抖动呼应赛博主题",
+    "url": "https://www.cyberpunk.net/"
+   }
+  ]
+ }
+}

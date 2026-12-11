@@ -1,0 +1,493 @@
+/*! 方向 A · 色块墙 —— 外壳样式。
+    规矩:颜色只用配色变量(--paper / --ink / --mut / --acc 及其 color-mix),
+    六个色块颜色由 shell.js 写进 --w1…--w6(条纹用);--wb1…--wb6 是外壳色块的底色,--wf1…--wf6 是其上读得清的前景色。
+    选择器一律带 .wall- 前缀或挂在 .vc-* 钩子上,不写进 .vc-stage 内部。 */
+
+:root {
+  --vc-u: 132px;
+  --vc-gap: 6px;          /* 题块与示例之间、示例之间只留 6px 墙色缝 */
+  --vc-rad: 0px;         /* 直角色块 */
+  --wall-gap: 6px;
+  --wall-pad: 24px;
+  --wall-font: "Bricolage Grotesque", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --wall-ink-2: color-mix(in srgb, var(--mut) 45%, var(--ink));   /* 次要文字:在六套配色下都够 4.5:1 */
+  font-synthesis: none;
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+html { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--ink) 45%, var(--paper)) transparent; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--wall-font);
+  font-size: 16px;
+  line-height: 1.6;
+  transition: background-color .5s ease, color .5s ease;
+}
+
+.wall-page { position: relative; }
+
+/* ---------- 10px 配色条纹:页头与分页处各一条,是页面唯一的节奏记号 ---------- */
+.wall-stripe,
+.wall-foot::before {
+  content: "";
+  display: block;
+  height: 10px;
+  background: repeating-linear-gradient(90deg,
+    var(--w1) 0 48px, var(--w2) 0 96px, var(--w3) 0 144px,
+    var(--w4) 0 192px, var(--w5) 0 240px, var(--w6) 0 288px);
+}
+
+/* ---------- 页头:标题 / 搜索 / 配色,三块按瀑布流的列宽对齐 ---------- */
+.wall-header {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 4), var(--col-w, 320px));
+  gap: var(--wall-gap);
+  align-items: stretch;
+  padding: var(--wall-gap) var(--wall-pad) 0;
+}
+html[data-cols="5"] .wall-title { grid-column: span 3; }
+html[data-cols="4"] .wall-title { grid-column: span 2; }
+html[data-cols="3"] .wall-title { grid-column: span 2; }
+html[data-cols="3"] .wall-pals  { grid-column: 1 / -1; }
+html[data-cols="2"] .wall-title { grid-column: span 2; }
+
+.wall-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 10px 0 14px;
+  min-width: 0;
+}
+.wall-title h1 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  margin: 0;
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+.wall-85 {
+  font-size: clamp(72px, 11.5vw, 168px);
+  font-weight: 800;
+  line-height: .8;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  margin-left: -4px;      /* 数字左侧的空白收掉,和下面的色块左边缘对齐 */
+}
+.wall-words { font-size: clamp(24px, 3.3vw, 46px); }
+.wall-br { display: none; }
+.wall-lead {
+  margin: 12px 0 0;
+  max-width: 34em;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--wall-ink-2);
+  text-wrap: pretty;
+}
+
+/* 搜索:一块墨色,是页头上唯一的「洞」 */
+.wall-search { display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; min-width: 0; padding: 10px 0 14px; }
+.wall-form { position: relative; display: flex; align-items: center; background: var(--ink); color: var(--paper); min-height: 60px; }
+.wall-slabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wall-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 60px;
+  padding: 0 12px 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--paper);
+  font-family: var(--wall-font);
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+}
+.wall-input::placeholder { color: color-mix(in srgb, var(--paper) 62%, var(--ink)); opacity: 1; }
+.wall-input::-webkit-search-cancel-button { display: none; }
+.wall-input:focus-visible ~ .wall-skey { outline: 2px solid var(--paper); outline-offset: 2px; }
+.wall-skey {
+  flex: none;
+  margin-right: 10px;
+  padding: 2px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--paper) 80%, var(--ink));
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.wall-clear {
+  flex: none;
+  height: 44px;
+  margin-right: 8px;
+  padding: 0 12px;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--wall-font);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.wall-status { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.45; min-height: 1.45em; text-wrap: pretty; }
+.wall-status small { display: block; font-size: 14px; font-weight: 400; color: var(--wall-ink-2); }
+
+/* 配色色样:六块竖立的漆样板,每块是一套配色的缩影 */
+.wall-pals {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--wall-gap);
+  min-width: 0;
+  padding: 10px 0 14px;
+  container-type: inline-size;
+}
+.wall-slab {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 84px;
+  padding: 0;
+  border: 0;
+  background: linear-gradient(90deg,
+    var(--s1) 0 16.66%, var(--s2) 0 33.33%, var(--s3) 0 50%,
+    var(--s4) 0 66.66%, var(--s5) 0 83.33%, var(--s6) 0 100%);
+  font-family: var(--wall-font);
+  cursor: pointer;
+}
+.wall-slab-name {
+  display: block;
+  padding: 8px 0;
+  background: var(--sa);
+  color: var(--saf);
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+}
+.wall-slab[aria-checked="true"] { outline: 3px solid var(--ink); outline-offset: 0; }
+@container (max-width: 299px) {
+  .wall-pals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---------- 分类页签:八个色块,就是八页;吸顶,滚到哪都能换页 ---------- */
+.wall-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: var(--wall-gap);
+  padding: 0 var(--wall-pad) var(--wall-gap);
+  background: var(--paper);
+  transition: background-color .5s ease;
+}
+.wall-tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  min-height: 62px;
+  padding: 8px 12px;
+  border: 0;
+  background: var(--c);
+  color: var(--cf);
+  font-family: var(--wall-font);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .5s ease, color .5s ease;
+}
+.wall-tab-name { font-size: 15px; font-weight: 900; line-height: 1.25; white-space: nowrap; }
+.wall-tab-count { font-size: 13px; font-weight: 500; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.wall-tab:hover .wall-tab-name { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.wall-tab[aria-current="page"] { outline: 3px solid var(--ink); outline-offset: 0; }
+.wall-tab[aria-current="page"] .wall-tab-count { font-weight: 800; }
+
+/* 键盘焦点:墙色一圈 + 墨色一圈,任何底色上都看得见 */
+.wall-tab:focus-visible,
+.wall-slab:focus-visible,
+.wall-clear:focus-visible,
+.wall-prev:focus-visible,
+.wall-next:focus-visible,
+.wall-empty-btn:focus-visible,
+.vc-en.wall-en:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 6px var(--ink);
+}
+
+/* ---------- 主体 ---------- */
+.wall-main { padding: 0 var(--wall-pad); }
+.wall-grid { position: relative; width: 100%; }
+
+/* 示例瓦片:内部统一无衬线 */
+.wall-grid .vc-demo { font-family: var(--wall-font); }
+.wall-grid .vc-cap { left: 5px; bottom: 3px; font-weight: 700; }
+.wall-grid .vc-how { font-weight: 700; }
+
+/* 题块:四块色块里最上面的一块。巨大的序号压在右上角,术语名、英文、一句话都写在颜色上 */
+.vc-head.wall-tblock {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 4px 8px;
+  margin: 0 0 var(--vc-gap);
+  padding: 12px 14px 14px;
+  background: var(--bg);
+  color: var(--fg);
+  container-type: inline-size;
+  transition: background-color .5s ease, color .5s ease;
+}
+.wall-no {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  justify-self: end;
+  margin: -8px -6px 0 0;
+  font-size: 96px;
+  font-weight: 800;
+  line-height: .82;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.wall-zh {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  margin: 0;
+  padding-top: 34px;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+/* 英文术语 = 可以拿去用的提示词关键词:反色的小块,点一下复制 */
+.vc-en.wall-en {
+  position: relative;
+  grid-column: 1 / -1;
+  justify-self: start;
+  max-width: 100%;
+  margin: 2px 0 0;
+  padding: 5px 10px 6px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: copy;
+  transition: background-color .5s ease, color .5s ease;
+}
+.vc-en.wall-en::after { content: ""; position: absolute; left: 0; right: 0; top: -9px; bottom: -9px; }   /* 可点范围补到 44px 高 */
+.vc-en.wall-en:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.wall-desc { grid-column: 1 / -1; margin: 6px 0 0; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--fg); text-wrap: pretty; }
+@container (max-width: 279px) {
+  .wall-no { font-size: 68px; margin: -6px -4px 0 0; }
+  .wall-zh { padding-top: 24px; }
+}
+
+/* ---------- 空状态:一块通栏的色块 ---------- */
+.wall-empty {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 28px;
+  box-sizing: border-box;
+  min-height: 300px;
+  padding: 28px 28px 28px 20px;
+  background: var(--acc);
+  color: var(--acc-fg);
+}
+.wall-empty-no {
+  grid-row: 1 / span 3;
+  font-size: clamp(120px, 18vw, 220px);
+  font-weight: 800;
+  line-height: .8;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.wall-empty h2 { margin: 0; font-size: clamp(24px, 2.6vw, 36px); font-weight: 900; line-height: 1.2; text-wrap: balance; }
+.wall-empty p { margin: 0; font-size: 16px; line-height: 1.6; max-width: 36em; text-wrap: pretty; }
+.wall-empty-btn {
+  justify-self: start;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--wall-font);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.wall-empty-terms { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; }
+.wall-empty-terms span { padding: 4px 10px 5px; background: color-mix(in srgb, var(--acc-fg) 14%, transparent); font-size: 14px; font-weight: 700; line-height: 1.3; }
+
+/* ---------- 分页:条纹 + 上一页 / 第几页 / 下一页 ---------- */
+.wall-foot { margin-top: var(--wall-gap); }
+.wall-pager {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) minmax(0, 3fr) minmax(120px, 1fr);
+  gap: var(--wall-gap);
+  padding: var(--wall-gap) var(--wall-pad) 0;
+}
+.wall-pager button,
+.wall-keys kbd,
+.wall-empty-btn { -webkit-tap-highlight-color: transparent; }
+.wall-prev,
+.wall-next {
+  min-height: 72px;
+  border: 0;
+  background: var(--wb2);
+  color: var(--wf2);
+  font-family: var(--wall-font);
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: background-color .5s ease, color .5s ease;
+}
+.wall-next { background: var(--wb5); color: var(--wf5); }
+.wall-prev:hover:not(:disabled),
+.wall-next:hover:not(:disabled) { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.wall-prev:disabled,
+.wall-next:disabled { background: color-mix(in srgb, var(--ink) 10%, var(--paper)); color: var(--wall-ink-2); cursor: default; }
+.wall-pstatus { margin: 0; padding: 6px 0; font-size: 20px; font-weight: 900; line-height: 1.3; text-align: center; align-self: center; text-wrap: balance; }
+.wall-pstatus small { display: block; font-size: 15px; font-weight: 400; color: var(--wall-ink-2); }
+.wall-keys { margin: 10px 0 0; padding: 0 var(--wall-pad); font-size: 13px; line-height: 1.6; color: var(--wall-ink-2); }
+.wall-keys kbd { display: inline-block; min-width: 24px; margin: 0 2px; padding: 0 6px; font-family: var(--wall-font); font-size: 13px; font-weight: 700; line-height: 22px; text-align: center; color: var(--ink); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--ink) 55%, var(--paper)); }
+.wall-credit { margin: 2px 0 0; padding: 6px var(--wall-pad) 20px; font-size: 13px; line-height: 1.5; color: var(--wall-ink-2); }
+.wall-credit span { white-space: nowrap; }
+@media (hover: none) { .wall-keys { display: none; } }
+
+/* ---------- 复制提示 ---------- */
+.wall-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  translate: -50% 0;
+  z-index: 50;
+  max-width: calc(100vw - 32px);
+  padding: 12px 20px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  box-shadow: 0 0 0 3px var(--paper);
+}
+.wall-toast[data-ok="false"] { text-decoration: underline; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 720px) {
+  :root { --wall-pad: 12px; }
+  .wall-header { grid-template-columns: minmax(0, 1fr); }
+  html[data-cols="2"] .wall-title,
+  html[data-cols="3"] .wall-title,
+  html[data-cols="4"] .wall-title,
+  html[data-cols="5"] .wall-title { grid-column: auto; }
+  .wall-title, .wall-search, .wall-pals { padding-top: 4px; }
+  .wall-title { padding-bottom: 6px; }
+  .wall-br { display: block; }
+  .wall-slab { min-height: 68px; }
+  .wall-slab-name { padding: 6px 0; }
+  .wall-tabs {
+    display: flex;
+    overflow-x: auto;
+    scroll-padding-left: var(--wall-pad);
+    scrollbar-width: none;
+  }
+  .wall-tabs::-webkit-scrollbar { display: none; }
+  .wall-tab { flex: 0 0 auto; min-width: 124px; min-height: 52px; padding: 6px 12px; }
+  .wall-tab-name { white-space: normal; }
+  .wall-empty { grid-template-columns: minmax(0, 1fr); }
+  .wall-empty-no { grid-row: auto; justify-self: start; }
+  .wall-empty-btn { grid-row: auto; }
+  .wall-pager { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .wall-pstatus { grid-column: 1 / -1; grid-row: 1; order: -1; text-align: left; padding: 2px 0 4px; font-size: 17px; }
+  .wall-prev, .wall-next { min-height: 60px; font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body, .wall-tab, .vc-head.wall-tblock, .vc-en.wall-en, .wall-prev, .wall-next, .wall-tabs { transition: none; }
+}
+
+/* ---------- 场景与案例:题块里的一行小字 ---------- */
+.wall-page .vc-more {
+  grid-column: 1 / -1;
+  margin: 8px 0 0;
+  color: var(--fg);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+}
+.wall-page .vc-more:hover { text-decoration-thickness: 2px; }
+/* 弹窗:一张放大的题块,顶上是当前配色的六色条纹 */
+.wall-page .vc-dialog {
+  border-radius: 0;
+  background:
+    linear-gradient(90deg, var(--p1), var(--p2), var(--p3), var(--p4), var(--p5), var(--p6)) top / 100% 10px no-repeat,
+    var(--paper);
+}
+.wall-page .vc-dialog-body { padding: 10px 0 24px; }
+.wall-page .vc-dialog-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 12px;
+  margin: 0 0 22px;
+  padding: 26px 28px 22px;
+  background: var(--ink);
+  color: var(--paper);
+}
+.wall-page .vc-dialog-no {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  margin: -10px -6px 0 0;
+  font-size: 88px;
+  font-weight: 800;
+  line-height: .82;
+  letter-spacing: -.045em;
+}
+.wall-page .vc-dialog-title {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+.wall-page .vc-dialog-en {
+  grid-column: 1;
+  justify-self: start;
+  margin-top: 6px;
+  padding: 5px 10px 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+}
+.wall-page .vc-dialog-desc { grid-column: 1; margin-top: 4px; font-size: 15px; }
+.wall-page .vc-dialog-close { grid-column: 2; grid-row: 3; justify-self: end; align-self: end; }
+.wall-page .vc-dialog-close button { border: 2px solid currentColor; font-weight: 700; }
+.wall-page .vc-dialog-sec, .wall-page .vc-dialog-note, .wall-page .vc-dialog-empty { margin: 0 28px 22px; }
+.wall-page .vc-dialog-sec h3 { display: inline-block; margin: 0 0 10px; padding: 3px 8px 4px; background: var(--acc); color: var(--vc-on-acc, var(--paper)); font-size: 13px; font-weight: 800; }
+.wall-page .vc-dialog-uses li { font-size: 16px; line-height: 1.6; }
+.wall-page .vc-dialog-uses li::before { background: var(--acc); }
+.wall-page .vc-dialog-cases li, .wall-page .vc-dialog-cases li:last-child { border-color: color-mix(in srgb, var(--ink) 28%, transparent); }
+.wall-page .vc-case-name { font-size: 16px; font-weight: 800; }
+.wall-page .vc-case-what { font-size: 14px; }
+.wall-page .vc-case-host { font-size: 12px; }
+@media (max-width: 560px) {
+  .wall-page .vc-dialog-head { padding: 20px 18px 18px; }
+  .wall-page .vc-dialog-title { font-size: 30px; }
+  .wall-page .vc-dialog-no { font-size: 64px; }
+  .wall-page .vc-dialog-sec, .wall-page .vc-dialog-note, .wall-page .vc-dialog-empty { margin-left: 18px; margin-right: 18px; }
+}

@@ -1,0 +1,284 @@
+{
+ "command-palette": {
+  "uses": [
+   "编辑器里的全局命令与文件跳转",
+   "SaaS 工具里搜索并执行操作",
+   "桌面启动器统一搜索应用与脚本"
+  ],
+  "cases": [
+   {
+    "name": "GitHub Command Palette",
+    "what": "按 Ctrl+K 或 Cmd+K 打开命令面板，跳转与执行操作",
+    "url": "https://docs.github.com/en/get-started/using-github/github-command-palette"
+   },
+   {
+    "name": "Raycast",
+    "what": "用一个搜索框启动应用、运行脚本和扩展命令",
+    "url": "https://www.raycast.com/"
+   },
+   {
+    "name": "Linear 帮助文档",
+    "what": "搜索文档单列 Command menu，用 open issue 等命令跳转",
+    "url": "https://linear.app/docs/search"
+   }
+  ]
+ },
+ "drag-drop": {
+  "uses": [
+   "看板卡片在列表之间移动排序",
+   "把文件拖进浏览器上传区域",
+   "设计工具调整图层顺序与嵌套"
+  ],
+  "cases": [
+   {
+    "name": "Google Drive",
+    "what": "把文件拖到文件夹上松手，完成移动",
+    "url": "https://drive.google.com/"
+   },
+   {
+    "name": "MDN HTML Drag and Drop API",
+    "what": "定义 dragstart、dragover、drop 等事件与数据传输流程",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API"
+   }
+  ]
+ },
+ "autocomplete": {
+  "uses": [
+   "搜索框输入时给出候选查询",
+   "邮箱收件人字段补全联系人",
+   "代码编辑器提示函数与变量"
+  ],
+  "cases": [
+   {
+    "name": "Google 搜索",
+    "what": "开始输入后，按真实搜索记录给出补全预测",
+    "url": "https://www.google.com/"
+   },
+   {
+    "name": "W3C ARIA APG Combobox",
+    "what": "定义输入框加候选列表的 ARIA 角色与键盘操作",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"
+   },
+   {
+    "name": "MDN datalist 元素",
+    "what": "用原生 datalist 给输入框挂一组候选值",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist"
+   }
+  ]
+ },
+ "debounce": {
+  "uses": [
+   "搜索框停止输入后再发请求",
+   "窗口 resize 与滚动监听合并",
+   "表单草稿的延迟自动保存"
+  ],
+  "cases": [
+   {
+    "name": "Lodash _.debounce",
+    "what": "wait 毫秒内重复调用会重置计时，只执行最后一次",
+    "url": "https://lodash.com/"
+   },
+   {
+    "name": "MDN setTimeout",
+    "what": "用定时器合并高频事件，是最常见的防抖实现方式",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/setTimeout"
+   }
+  ]
+ },
+ "inline-edit": {
+  "uses": [
+   "文件管理器里给文件就地改名",
+   "表格单元格双击后直接输入",
+   "聊天消息点编辑后原地修改"
+  ],
+  "cases": [
+   {
+    "name": "MDN contenteditable",
+    "what": "把元素设为可编辑，点击后原地修改文本",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/contenteditable"
+   },
+   {
+    "name": "AG Grid Cell Editing",
+    "what": "列开启 editable 后，单元格可原地进入编辑",
+    "url": "https://www.ag-grid.com/react-data-grid/cell-editing/"
+   }
+  ]
+ },
+ "progressive-disclosure": {
+  "uses": [
+   "设置页把高级选项折叠起来",
+   "长表单拆成多步向导填写",
+   "详情页用「更多」展开参数"
+  ],
+  "cases": [
+   {
+    "name": "MDN details 元素",
+    "what": "用可折叠的 details 收起次要选项，展开后才显示",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"
+   },
+   {
+    "name": "Nielsen Norman Group",
+    "what": "把渐进式披露定义为先给少数关键选项，再按需展开",
+    "url": "https://www.nngroup.com/articles/progressive-disclosure/"
+   },
+   {
+    "name": "Apple HIG Disclosure Controls",
+    "what": "用展开三角控制附加信息的显示与隐藏",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls"
+   }
+  ]
+ },
+ "undo": {
+  "uses": [
+   "误发邮件后的撤销发送提示",
+   "编辑器里撤销与重做文本修改",
+   "批量操作后提供回滚入口"
+  ],
+  "cases": [
+   {
+    "name": "Gmail Undo Send",
+    "what": "发送后 5 到 30 秒内可点 Undo 撤销该邮件",
+    "url": "https://support.google.com/mail/answer/2819488?hl=en"
+   },
+   {
+    "name": "Nielsen Norman Group",
+    "what": "把支持撤销与重做列为用户控制与自由的启发式",
+    "url": "https://www.nngroup.com/articles/user-control-and-freedom/"
+   },
+   {
+    "name": "Apple HIG Undo and Redo",
+    "what": "用系统撤销栈支持多步回退与重做",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/undo-and-redo"
+   }
+  ]
+ },
+ "long-press": {
+  "uses": [
+   "手机桌面长按图标进入整理",
+   "消息长按弹出回复与删除",
+   "图片长按保存或识别文字"
+  ],
+  "cases": [
+   {
+    "name": "Android Developers Menus",
+    "what": "长按视图弹出浮动上下文菜单，列出针对该项的操作",
+    "url": "https://developer.android.com/develop/ui/views/components/menus"
+   },
+   {
+    "name": "Apple HIG Context Menus",
+    "what": "在 iOS 与 iPadOS 上用长按唤出上下文菜单",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus"
+   }
+  ]
+ },
+ "swipe-actions": {
+  "uses": [
+   "邮件列表左滑归档或删除",
+   "待办条目滑动标记完成",
+   "消息列表滑动置顶或忽略"
+  ],
+  "cases": [
+   {
+    "name": "Apple Mail",
+    "what": "在邮件列表左滑邮件，露出删除与归档操作",
+    "url": "https://support.apple.com/guide/iphone/delete-and-recover-emails-iphb02be90ba/ios"
+   },
+   {
+    "name": "Flutter Dismissible",
+    "what": "滑动列表项超过阈值后把它从列表中移除",
+    "url": "https://api.flutter.dev/flutter/widgets/Dismissible-class.html"
+   },
+   {
+    "name": "Apple HIG — Lists and tables",
+    "what": "iOS 列表行可配置前后两侧的滑动操作",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/lists-and-tables"
+   }
+  ]
+ },
+ "rubber-band": {
+  "uses": [
+   "iOS 列表到顶后的弹性回弹",
+   "下拉刷新时的橡皮筋反馈",
+   "桌面触控板滚动到边界回弹"
+  ],
+  "cases": [
+   {
+    "name": "Apple HIG — Scroll views",
+    "what": "滚动视图在边界处允许短暂越界，松手后回弹",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views"
+   },
+   {
+    "name": "MDN overscroll-behavior",
+    "what": "none 同时禁用越界滚动与 bounce 回弹效果",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior"
+   }
+  ]
+ },
+ "coyote-time": {
+  "uses": [
+   "平台跳跃游戏的跳跃容错",
+   "跑酷游戏离地后的短暂起跳窗口",
+   "手游虚拟按键的判定宽限"
+  ],
+  "cases": [
+   {
+    "name": "Wikipedia 游戏术语表",
+    "what": "离开地面后仍可在几帧内起跳的容错机制",
+    "url": "https://en.wikipedia.org/wiki/Coyote_time"
+   },
+   {
+    "name": "Polygon 采访 Celeste 开发者",
+    "what": "Maddy Thorson 拆解 Celeste 跳跃手感与判定容错机制",
+    "url": "https://www.polygon.com/2020/3/13/21178378/celeste-jumping-mechanics-secrets-development-maddy-thorson-platformer"
+   },
+   {
+    "name": "Polygon 开发者隐藏技巧",
+    "what": "开发者自曝包括跳跃容错在内的隐藏判定技巧",
+    "url": "https://www.polygon.com/2017/9/2/16247112/video-game-developer-secrets"
+   }
+  ]
+ },
+ "optimistic-ui": {
+  "uses": [
+   "点赞与收藏的即时高亮",
+   "聊天消息发出后立刻上屏",
+   "任务勾选后马上标记完成"
+  ],
+  "cases": [
+   {
+    "name": "React useOptimistic",
+    "what": "Action 进行中先渲染预期值，失败后回滚",
+    "url": "https://react.dev/reference/react/useOptimistic"
+   },
+   {
+    "name": "TanStack Query 乐观更新",
+    "what": "在 mutation 完成前先改本地缓存，出错再回滚",
+    "url": "https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates"
+   }
+  ]
+ },
+ "perceived-speed": {
+  "uses": [
+   "首屏加载先显示骨架屏",
+   "长任务用分段进度提示",
+   "点击后立刻给视觉反馈"
+  ],
+  "cases": [
+   {
+    "name": "Nielsen Norman Group 响应时间",
+    "what": "把响应时间分为 0.1 秒、1 秒、10 秒三个阈值",
+    "url": "https://www.nngroup.com/articles/response-times-3-important-limits/"
+   },
+   {
+    "name": "Next.js loading.js",
+    "what": "导航时先显示骨架或 spinner，再换入内容",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/loading"
+   },
+   {
+    "name": "Nielsen Norman Group 骨架屏",
+    "what": "用占位骨架降低用户的感知加载时间",
+    "url": "https://www.nngroup.com/articles/skeleton-screens/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>术语图鉴:85 个值得了解的 Vibe Coding 术语</title>
+<link rel="stylesheet" href="../../engine/engine.css">
+<link rel="stylesheet" href="shell.css">
+<!-- 字体:标题 Noto Serif SC 900,小字 Noto Sans SC 400 / 700 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@900&display=swap">
+<script src="../../engine/palettes.js"></script>
+<script src="../../engine/assets.js"></script>
+<script src="../../engine/fonts.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="../../engine/term-list.js"></script>
+<script src="../../engine/details.js"></script>
+<script src="../../demos/_reference.js"></script>
+<script src="../../demos/visual.js"></script>
+<script src="../../demos/light.js"></script>
+<script src="../../demos/motion.js"></script>
+<script src="../../demos/mouse.js"></script>
+<script src="../../demos/scroll.js"></script>
+<script src="../../demos/type.js"></script>
+<script src="../../demos/layout.js"></script>
+<script src="../../demos/ux.js"></script>
+<script src="../../demos/ux2.js"></script>
+<script src="../../demos/_stub.js"></script>
+<script src="shell.js"></script>
+</head>
+<body class="sp-page">
+
+<header class="sp-poster">
+  <div class="sp-mast">
+    <div class="sp-fig" id="fig" aria-hidden="true"></div>
+    <div class="sp-mast-text">
+      <h1 class="sp-title">术语图鉴</h1>
+      <p class="sp-latin">85 VIBE CODING TERMS</p>
+    </div>
+  </div>
+
+  <div class="sp-info">
+    <section class="sp-block sp-search">
+      <h2 class="sp-label"><i class="sp-sq"></i>检索</h2>
+      <form class="sp-form" id="search-form" role="search" autocomplete="off">
+        <input class="sp-input" id="search-input" type="text" inputmode="search" enterkeyhint="search" placeholder="输入中文名、英文名或描述"
+               aria-label="搜索术语" autocomplete="off" spellcheck="false">
+        <button class="sp-clear" id="search-clear" type="button" aria-label="清空搜索" hidden>清除</button>
+      </form>
+      <p class="sp-status" id="search-status" aria-live="polite">按 / 搜索,Esc 清空</p>
+    </section>
+
+    <section class="sp-block sp-cats">
+      <h2 class="sp-label"><i class="sp-sq"></i>分类</h2>
+      <div class="sp-tabs" id="tabs" role="group" aria-label="按分类浏览"></div>
+    </section>
+
+    <section class="sp-block sp-pals">
+      <h2 class="sp-label"><i class="sp-sq"></i>配色</h2>
+      <div class="sp-swatches" id="swatches" role="group" aria-label="切换配色"></div>
+    </section>
+
+    <section class="sp-block sp-pager">
+      <h2 class="sp-label"><i class="sp-sq"></i>翻页</h2>
+      <div class="sp-pager-row">
+        <button class="sp-pg" id="pg-prev" type="button">上一页</button>
+        <button class="sp-pg" id="pg-next" type="button">下一页</button>
+        <p class="sp-pageinfo"><span id="page-info">第 1 页,共 8 页</span><span class="sp-kbd" id="page-kbd">键盘 ← → 翻页</span></p>
+      </div>
+    </section>
+  </div>
+</header>
+
+<div class="sp-rule" aria-hidden="true"></div>
+
+<nav class="sp-bar" id="strip" aria-label="分类与翻页">
+  <div class="sp-bar-tabs" id="strip-tabs"></div>
+  <div class="sp-bar-pager">
+    <span class="sp-bar-no" id="strip-no">第 1 页,共 8 页</span>
+    <button class="sp-bar-pg" id="strip-prev" type="button">上一页</button>
+    <button class="sp-bar-pg" id="strip-next" type="button">下一页</button>
+  </div>
+</nav>
+
+<main class="sp-main" id="main">
+  <div class="sp-empty" id="empty" hidden>
+    <p class="sp-empty-text" id="empty-text"></p>
+    <button class="sp-pg" id="empty-clear" type="button">清除搜索</button>
+  </div>
+  <div id="grid"></div>
+</main>
+
+<footer class="sp-foot">
+  <p class="sp-credit">图片:Michal Klajban、Basile Morin / Wikimedia Commons,CC BY-SA 4.0</p>
+  <div class="sp-rule sp-rule-end" aria-hidden="true"></div>
+</footer>
+
+<div class="sp-toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
