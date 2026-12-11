@@ -15,7 +15,7 @@
 ## 怎么看
 
 - 直接下载仓库,双击 `dist/` 里的任意一个 HTML。
-- 或者在仓库的 Settings → Pages 里把发布目录设为 `/dist`,用 GitHub Pages 打开。
+- 或者在仓库的 Settings → Pages 里把 Source 设为 **GitHub Actions**,推送到 `main` 后 `.github/workflows/pages.yml` 会把 `dist/` 发布成网站。
 
 ## 功能
 
